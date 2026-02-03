@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi gorda hermosa 💖</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffebee;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-align: center;
+        }
+        h1 { color: #d32f2f; font-size: 2.5rem; }
+        .gif { width: 200px; margin-bottom: 20px; }
+        .buttons { display: flex; gap: 20px; margin-top: 20px; }
+        button {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #yesBtn { background-color: #4caf50; color: white; }
+        #noBtn { background-color: #f44336; color: white; position: relative; }
+    </style>
+</head>
+<body>
+
+    <marquee direction="right" scrollamount="7">
+            <img src="Foto1.jpeg" height="180" style="border: 4px solid red;">
+            <img src="Foto2.jpeg" height="180" style="border: 4px solid purple;">
+            <img src="Foto3.jpeg" height="180" style="border: 4px solid red;">
+            <img src="Foto4.jpeg" height="180" style="border: 4px solid purple;">
+            <img src="Foto5.jpeg" height="180" style="border: 4px solid red;">
+            <img src="Foto6.jpeg" height="180" style="border: 4px solid purple;">
+            <img src="Foto7.jpeg" height="180" style="border: 4px solid red;">
+            <video autoplay muted loop playsinline class="gif-video"></video>
+            <video width="280" controls style="border: 5px solid rgb(255, 0, 0);">
+            <source src="Video.mp4" type="video/mp4">
+            
+            
+        </marquee>
+    <h1>HOLA GORDITA, TE TENGO UNA PREGUNTAAAA</h1>
+<h2>¿QUIERES SER MI SAN VALENTIN? 🥺💘💘💘</h2>
+<h3>Por este año 2026 y por tooooodos los siguientes</h3>
+
+        
+    <div class="buttons">
+        <button id="yesBtn">SIIIIIIIIIII😍</button>
+        <button id="noBtn">NO 😢</button>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById('noBtn');
+        const yesBtn = document.getElementById('yesBtn');
+
+        // El botón "No" se escapa
+        noBtn.addEventListener('mouseover', () => {
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = `${x}px`;
+            noBtn.style.top = `${y}px`;
+        });
+        // Al hacer click en "Sí"
+        yesBtn.addEventListener('click', () => {
+            alert(' Te amo muchoooooo ❤️');
+            window.location.href = "https://youtu.be/7HfabBDl_-o?si=R-SPg0UPi2gTeJaO"; // O un link a su canción favorita
+        });
+    </script>
+</body>
+</html>
